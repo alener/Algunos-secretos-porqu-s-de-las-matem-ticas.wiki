@@ -33,6 +33,7 @@ Author’s note. This paper is the first part — slightly modified — of my th
 May 12, 1920 at the University of Warsaw for the degree of Doctor of Philosophy.
 
 Note. This English translation of Kuratowski’s paper Sur l’op ́eration A de l’analysis situs (in French), Fund. Math., 3(1922), 182–199, was prepared by Mark Bowron in August 2010.
+
   "Los límites de mi mundo son los límites de mi lenguaje" L. Wittgenstein
 
 
