@@ -1,9 +1,9 @@
-Algunos secretos porqués de las matematicas
+# Algunos secretos porqués de las matematicas
 
 
 
 
-Algebra of logic, by J. L. Couturat
+## Algebra of logic, by J. L. Couturat
 
 
 
@@ -24,7 +24,7 @@ Este hallazgo es producto de la referencia del paper que sigue
 
 
 
-On the Topological Closure Operation
+## On the Topological Closure Operation
 
 by Kazimierz Kuratowski
 
@@ -46,8 +46,7 @@ Puede verse cómo la genésis de la topología y de todo lo que le siguió, pudi
 
 
 
-Euler’s Gem
-
+## Euler’s Gem
 The Polyhedron Formula and the Birth of Topology
   
 by David S. Richeson
@@ -65,7 +64,7 @@ Este es un libro que se enseña en algunas secundarias del primer mundo, lo que 
 
 
 
-The Cauchy-Schwarz Master Class: An Introduction to the Art of Mathematical Inequalities
+## The Cauchy-Schwarz Master Class: An Introduction to the Art of Mathematical Inequalities
 
 
 
@@ -82,7 +81,7 @@ Las desigualdades cómo hilo conductor y cómo conector de cuestiones aparetemen
 
 
 
-Visual Group Theory by Nathan C. Carter 
+## Visual Group Theory by Nathan C. Carter 
 
 
 El pensamiento visual es una forma probada de encarar muy duras teorias de una forma motivante, que puede dar origen a nuevas formas de pensamiento.
@@ -94,7 +93,7 @@ Viene con un software que hace aún más fácil su aprendizaje
 
 
 
-Conceptual Mathematics, a first introduction to categories by William Lawvere
+## Conceptual Mathematics, a first introduction to categories by William Lawvere
 
 
 Otro "librito" de secundaria, pero cuya pretensión no es otra que la de enseñar a pensar en categorías
@@ -109,7 +108,7 @@ Otro libro lleno de gráficos que conducen y hacen más plástico al pensamiento
 
 Algo un poco menos serio aún:
 
-La naturaleza del infinito vista en El gran hotel de Hilbert en un video de youtube:
+## La naturaleza del infinito vista en El gran hotel de Hilbert en un video de youtube:
 
 [https://www.youtube.com/watch?v=_5x-j0zRv5w](https://www.youtube.com/watch?v=_5x-j0zRv5w)
 
