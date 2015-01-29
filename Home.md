@@ -18,8 +18,7 @@ La operación unión cómo el menor conjunto que incluye a ambos
 Este hallazgo es producto de la referencia del paper que sigue
 
 
-"https://www.gutenberg.org/files/10836/10836-pdf.pdf":https://www.gutenberg.org/files/10836/10836-pdf.pdf
-
+"https://www.gutenberg.org/files/10836/10836-pdf.pdf"
 
 
 
