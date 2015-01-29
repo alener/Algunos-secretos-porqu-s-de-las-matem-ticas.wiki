@@ -18,7 +18,7 @@ La operación unión cómo el menor conjunto que incluye a ambos
 Este hallazgo es producto de la referencia del paper que sigue
 
 
-"https://www.gutenberg.org/files/10836/10836-pdf.pdf"
+https://www.gutenberg.org/files/10836/10836-pdf.pdf
 
 
 
@@ -41,8 +41,7 @@ Las cuatro celebres propiedades de la operación clausura cómo contrarias a las
 Puede verse cómo la genésis de la topología y de todo lo que le siguió, pudiéndose vislumbrar, en cierta medida, la formación de tan historica teoría, hecha en una tesis de filosofía.
 
 
-"http://www.mathtransit.com/cornucopia/1922_kuratowski_english.pdf":http://www.mathtransit.com/cornucopia/1922_kuratowski_english.pdf
-
+http://www.mathtransit.com/cornucopia/1922_kuratowski_english.pdf
 
 
 
@@ -59,7 +58,7 @@ Este es un libro que se enseña en algunas secundarias del primer mundo, lo que 
  cientifico basado en interrogantes poderosos.
 
 
-"http://press.princeton.edu/titles/8722.html":http://press.princeton.edu/titles/8722.html
+http://press.princeton.edu/titles/8722.html
 
 
 
@@ -76,8 +75,7 @@ Este es un libro que se enseña en algunas secundarias del primer mundo, lo que 
 Las desigualdades cómo hilo conductor y cómo conector de cuestiones aparetemente disconexas, algo ya visto a otro nivel en "Algebra of Logic"
 
 
-"http://www-stat.wharton.upenn.edu/~steele/Publications/Books/CSMC/CSMC_index.html":http://www-stat.wharton.upenn.edu/~steele/Publications/Books/CSMC/CSMC_index.html
-
+http://www-stat.wharton.upenn.edu/~steele/Publications/Books/CSMC/CSMC_index.html
 
 
 
@@ -88,7 +86,7 @@ El pensamiento visual es una forma probada de encarar muy duras teorias de una f
 
 Viene con un software que hace aún más fácil su aprendizaje
 
-"http://web.bentley.edu/empl/c/ncarter/vgt/":http://web.bentley.edu/empl/c/ncarter/vgt/
+http://web.bentley.edu/empl/c/ncarter/vgt/
 
 
 
@@ -101,8 +99,7 @@ Otro "librito" de secundaria, pero cuya pretensión no es otra que la de enseña
 Otro libro lleno de gráficos que conducen y hacen más plástico al pensamiento
 
 
-"http://www.cambridge.org/si/academic/subjects/mathematics/logic-categories-and-sets/conceptual-mathematics-first-introduction-categories-2nd-edition":http://www.cambridge.org/si/academic/subjects/mathematics/logic-categories-and-sets/conceptual-mathematics-first-introduction-categories-2nd-edition
-
+http://www.cambridge.org/si/academic/subjects/mathematics/logic-categories-and-sets/conceptual-mathematics-first-introduction-categories-2nd-edition
 
 
 
